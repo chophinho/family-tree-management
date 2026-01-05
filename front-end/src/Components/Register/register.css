@@ -1,0 +1,28 @@
+.register-container {
+  place-self: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 3rem;
+  border-radius: 12px;
+  height: 400px;
+  width: 200px;
+  min-width: 20%;
+  background-color: rgb(218, 218, 218);
+  text-align: center;
+}
+
+.register-title {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+.register-error {
+  margin-top: 1rem;
+  align-self: center;
+  color: green;
+}
+.button {
+  background-color: green;
+}
